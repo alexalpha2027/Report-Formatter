@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next {
+  height: 100%;
+}
+
+/* Simple editor styles */
+.editor-area {
+  min-height: 400px;
+}
+
+.preview-content h1 { @apply text-2xl font-bold my-4; }
+.preview-content h2 { @apply text-xl font-semibold my-3; }
+.preview-content h3 { @apply text-lg font-semibold my-2; }
+
+.chapter-divider {
+  border-top: 2px dashed #cbd5e1; /* slate-300 */
+  margin: 1.25rem 0;
+  padding-top: 0.5rem;
+  color: #64748b;
+  font-style: italic;
+}
